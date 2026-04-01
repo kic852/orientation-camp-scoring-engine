@@ -42,7 +42,7 @@ Project layout:
 
 **Marks earning Game**
 
-- Games include 8 games with  each with rules for awarding or adjusting **Game Marks** (including betting, and photo-size tiers where specified in the product spec).
+- Games include 8 games, each with rules for awarding or adjusting **Game Marks** (including betting, and photo-size tiers where specified in the product spec).
 
 ### Shopkeeper
 
@@ -114,4 +114,3 @@ Point the frontend at your API URL (see `backend/env.example` and any `VITE_*` o
 ## License
 
 Add a `LICENSE` file if you want to specify terms for a public repository.
-#
