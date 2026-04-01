@@ -1,0 +1,7 @@
+# Local spec / prompts (do not commit)
+prompt.txt
+
+# Backend secrets
+backend/.env
+render-deployment-guide.md
+render-quick-start.md
